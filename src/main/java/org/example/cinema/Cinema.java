@@ -85,7 +85,7 @@ public class Cinema {
         }
         if(count > 4) return;
         for(int i = 1; i <= getSessionById(sessionId).totalSeats; i++){
-            if(!(getSessionById(sessionId).occupiedSeats.contains(i))) IO.print("all free seats: "+i+", ");
+            if(!(getSessionById(sessionId).occupiedSeats.contains(i))) IO.println("free seats: "+i+", ");
         }
         int chosenSeat = Util.scanInt("enter number of seat you want to take: ");
         while(chosenSeat < 0 || chosenSeat > getSessionById(sessionId).totalSeats
@@ -126,7 +126,7 @@ public class Cinema {
             sessionId = Util.scanInt("wrong id, enter again: ");
         }
         for(int i = 1; i <= getSessionById(sessionId).totalSeats; i++){
-            if(!(getSessionById(sessionId).occupiedSeats.contains(i))) IO.print("all free seats: "+i+", ");
+            if(!(getSessionById(sessionId).occupiedSeats.contains(i))) IO.println("free seats: "+i+", ");
         }
     }
 
@@ -143,10 +143,15 @@ public class Cinema {
         for(Session j: sessions){
             totalIncome += j.ticketPrice * j.occupiedSeats.size();
         }
+        IO.println("all movies: ");
         viewAllMovies();
+        IO.println("all sessions: ");
         viewAllSessions();
+        IO.println("sold tickets: ");
         IO.println("all sold tickets: "+soldTickets);
+        IO.println("all free seats");
         IO.println("all free seats: "+freeSeats);
+        IO.println("total income");
         IO.println("total income: "+totalIncome);
     }
 

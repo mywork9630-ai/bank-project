@@ -19,7 +19,7 @@ public class Movie {
     }
 
     public String toString(){
-        return "id: "+id+"title: "+title+ "genre: "+genre+"duration: "+duration+"age limit: "+ageLimit;
+        return "id: "+id+", title: "+title+ ", genre: "+genre+", duration: "+duration+", age limit: "+ageLimit;
     }
 
 }

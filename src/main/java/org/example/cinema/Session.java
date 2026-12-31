@@ -32,6 +32,6 @@ public class Session {
     }
 
     public String toString(){
-        return "id: "+id+"movie: "+movie+"time: "+time+"ticketPrice: "+ticketPrice+"occupied seats: "+occupiedSeats+"total seats: "+totalSeats;
+        return "id: "+id+", movie: "+movie+", time: "+time+", ticketPrice: "+ticketPrice+", occupied seats: "+occupiedSeats+", total seats: "+totalSeats;
     }
 }
