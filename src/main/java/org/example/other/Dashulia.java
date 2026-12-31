@@ -1,4 +1,4 @@
-package org.example;
+package org.example.other;
 
 public class Dashulia {
     static void main() {
